@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: embedcc-compiler-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/compiler/health
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: CORS_ORIGIN
+        sync: false
+      - key: COMPILER_DB_PATH
+        value: "/app/data/compiler_history.sqlite"

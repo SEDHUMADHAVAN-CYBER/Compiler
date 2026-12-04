@@ -1,0 +1,6 @@
+{
+  "name": "EmbedCC Studio — Embedded C Mini Compiler",
+  "description": "Full-stack Mini Compiler for Embedded Systems C-subset programming featuring lexical analysis, recursive descent parsing, AST generation, three-address code, peephole optimization, dead-code elimination, and pseudo-assembly generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
